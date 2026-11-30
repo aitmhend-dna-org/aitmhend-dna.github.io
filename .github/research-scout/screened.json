@@ -64,6 +64,14 @@
       "date": "2025-12-17",
       "screened": "2026-09-16"
     },
+    "10.1002/ece3.74442": {
+      "decision": "reject",
+      "reason": "Non-human study: phylogeography of leopard (Panthera pardus) subspecies for conservation and wildlife forensics, with no human population genetics.",
+      "title": "Range‐Wide Phylogeographic Analyses of Leopards ( Panthera pardus ) Reveal African Mito‐Nuclear Discordance and Previously Unrecognized Diversity",
+      "journal": "Ecology and Evolution",
+      "date": "2026-11-29",
+      "screened": "2026-11-30"
+    },
     "10.1002/ece3.74668": {
       "decision": "reject",
       "reason": "Non-human study: population genetics of the small hive beetle Aethina tumida, an insect parasite of bee colonies in Kenya.",
@@ -488,6 +496,14 @@
       "date": "2026-06-03",
       "screened": "2026-09-10"
     },
+    "10.1051/parasite/2026065": {
+      "decision": "reject",
+      "reason": "Non-human study: new microsatellite markers for tsetse fly (Glossina austeni) population genetics in Mozambique, aimed at vector control.",
+      "title": "Development and characterisation of microsatellite markers for analysing the population genetics of the tsetse fly Glossina austeni",
+      "journal": "Parasite",
+      "date": "2026-11-23",
+      "screened": "2026-11-30"
+    },
     "10.1073/pnas.2516263123": {
       "decision": "accept",
       "reason": "Whole-genome study of 125 Sudanese people reporting deep structure from Nilo-Saharan, West Eurasian, Northern African and Western African ancestry, plus signatures of the Arab expansion.",
@@ -527,6 +543,14 @@
       "journal": "AoB PLANTS",
       "date": "2026-05-20",
       "screened": "2026-09-10"
+    },
+    "10.1093/femsmc/xtag057": {
+      "decision": "reject",
+      "reason": "Non-human study: stress-tolerant Bacillus soil bacteria from saline Moroccan soil, tested as crop inoculants, not human genetics.",
+      "title": "Multi-stress-tolerant Bacillus from salt-affected arid soil",
+      "journal": "FEMS Microbes",
+      "date": "2026-11-13",
+      "screened": "2026-11-30"
     },
     "10.1093/g3journal/jkaf267": {
       "decision": "reject",
@@ -1159,6 +1183,14 @@
       "journal": "Genes",
       "date": "2026-01-20",
       "screened": "2026-09-16"
+    },
+    "10.3390/genes17111471": {
+      "decision": "reject",
+      "reason": "Non-human study: a reference genome assembly for the Barbary macaque, a Moroccan and Algerian primate, so its North African range tells us nothing about human population history.",
+      "title": "De Novo Genome Assembly and Annotation of the Barbary Macaque (Macaca sylvanus), an Endangered Primate Endemic to North Africa",
+      "journal": "Genes",
+      "date": "2026-11-19",
+      "screened": "2026-11-30"
     },
     "10.3390/ijms27219980": {
       "decision": "reject",
