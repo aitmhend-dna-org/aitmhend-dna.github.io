@@ -32,6 +32,38 @@
       "date": "2026-05-25",
       "screened": "2026-09-16"
     },
+    "10.1002/alz71965_007371": {
+      "decision": "reject",
+      "reason": "Disease-association study: admixture mapping of Alzheimer's risk loci in 16,323 people from Spain, Chile and Tunisia, whose reported signals are European and Native American ancestry tracts, not North African population history.",
+      "title": "Large‐scale admixture mapping reveals ancestry‐specific genetic architecture of Alzheimer’s disease",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-04",
+      "screened": "2026-12-07"
+    },
+    "10.1002/alz71965_008737": {
+      "decision": "reject",
+      "reason": "Clinical genetics: a search for rare potentially pathogenic Alzheimer variants in genes such as PSEN1 and SORL1 in people from eight sub-Saharan African countries, not population history.",
+      "title": "Identification Of Potentially Pathogenic AD Rare Variants In African Population: Insight From The Dawn Study",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-04",
+      "screened": "2026-12-07"
+    },
+    "10.1002/alz71965_008842": {
+      "decision": "reject",
+      "reason": "Alzheimer disease genome-wide association study across West, Central and East African cohorts; its ancestry analysis serves AD risk loci and covers no North African population.",
+      "title": "Pan‐African Genome‐wide Study of Alzheimer Disease Highlights Regional Genetic Variation and Refines Risk Loci",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-04",
+      "screened": "2026-12-07"
+    },
+    "10.1002/alz71965_009127": {
+      "decision": "reject",
+      "reason": "Alzheimer disease genetics: it genotypes 2,457 people from nine sub-Saharan African countries to inform AD risk analysis, and the abstract reports no North African population or finding.",
+      "title": "Leveraging African Ancestral Analyses To Unveil Insights Into Alzheimer Disease Mechanisms And Risk Heterogeneity Across All Populations",
+      "journal": "Alzheimer's & Dementia",
+      "date": "2026-12-04",
+      "screened": "2026-12-07"
+    },
     "10.1002/ana.78181": {
       "decision": "reject",
       "reason": "Clinical genetics of age at onset in LRRK2 Parkinson's disease.",
@@ -351,6 +383,14 @@
       "journal": "Infection, Genetics and Evolution",
       "date": "2026-03",
       "screened": "2026-09-16"
+    },
+    "10.1016/j.meegid.2026.106068": {
+      "decision": "reject",
+      "reason": "Disease-variant review of APOL1 G1 and G2 kidney and cardiovascular risk in sub-Saharan ancestry populations, with no North African population finding in the abstract.",
+      "title": "Trypanolytic APOL1 variants impaired health of sub-Saharan ancestry for 10,000 years: An evolutionary trade-off",
+      "journal": "Infection, Genetics and Evolution",
+      "date": "2026-11",
+      "screened": "2026-12-07"
     },
     "10.1016/j.neuroscience.2026.10.026": {
       "decision": "reject",
@@ -967,6 +1007,14 @@
       "journal": "PLOS Genetics",
       "date": "2025-12-01",
       "screened": "2026-09-16"
+    },
+    "10.1371/journal.pgph.0006340": {
+      "decision": "reject",
+      "reason": "Non-human study: whole-genome sequencing of drug-resistant Klebsiella pneumoniae bacteria in Tunisian hospitals, about antimicrobial resistance and hospital transmission.",
+      "title": "Genomic surveillance of third-generation cephalosporin-resistant Klebsiella pneumoniae in Tunisian AMR Surveillance System Hospitals",
+      "journal": "PLOS Global Public Health",
+      "date": "2026-11-30",
+      "screened": "2026-12-07"
     },
     "10.1371/journal.pntd.0013113": {
       "decision": "reject",
