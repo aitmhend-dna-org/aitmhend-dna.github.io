@@ -696,6 +696,14 @@
       "date": "2025-10-28",
       "screened": "2026-09-16"
     },
+    "10.1097/ms9.0000000000005869": {
+      "decision": "reject",
+      "reason": "A comparison of early-onset colorectal cancer incidence rates in Black Americans and sub-Saharan Africa that reports no genetic data and attributes the differences to environment and lifestyle.",
+      "title": "Trends in early-onset colorectal cancer incidence (2000–2022) among Black Americans and sub-Saharan African populations: a comparative analysis",
+      "journal": "Annals of Medicine & Surgery",
+      "date": "2026-11-26",
+      "screened": "2026-12-15"
+    },
     "10.1098/rspb.2025.1416": {
       "decision": "reject",
       "reason": "Non-human: genome divergence between European anchovy ecotypes.",
@@ -1015,6 +1023,14 @@
       "journal": "PLOS Global Public Health",
       "date": "2026-11-30",
       "screened": "2026-12-07"
+    },
+    "10.1371/journal.pmed.1005313": {
+      "decision": "reject",
+      "reason": "A genome-wide association study of HIV-1 infection status in South and East African participants, which is disease genetics rather than population history and covers no North African population.",
+      "title": "CCR5 regulatory variants associated with HIV-1 infection status in sub-Saharan African populations: A genome-wide association study",
+      "journal": "PLOS Medicine",
+      "date": "2026-12-10",
+      "screened": "2026-12-15"
     },
     "10.1371/journal.pntd.0013113": {
       "decision": "reject",
