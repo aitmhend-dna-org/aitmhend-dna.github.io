@@ -832,6 +832,14 @@
       "date": "2026-04-28",
       "screened": "2026-09-16"
     },
+    "10.1136/jmg-2026-111807": {
+      "decision": "reject",
+      "reason": "Clinical study of germline ATM cancer-susceptibility variants in 331 Israeli pancreatic cancer patients; the single North African Jewish founder mutation carrier is a clinical finding, not population history.",
+      "title": "Prevalence of germline ATM pathogenic variants in an unselected Israeli pancreatic ductal adenocarcinoma patient cohort",
+      "journal": "Journal of Medical Genetics",
+      "date": "2026-11-23",
+      "screened": "2026-12-28"
+    },
     "10.1152/physiolgenomics.00268.2025": {
       "decision": "reject",
       "reason": "Trait-association study of lactose digestion in African populations.",
